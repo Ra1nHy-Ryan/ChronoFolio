@@ -31,7 +31,7 @@ $templates = [IO.Directory]::CreateDirectory((Join-Path $data.FullName 'template
 [IO.File]::WriteAllText((Join-Path $asset.FullName '附件 样例.txt'), '湖边步道')
 [IO.File]::WriteAllText((Join-Path $templates.FullName '晨间.md'), '# {{date}} 计划')
 [IO.File]::WriteAllText((Join-Path $day 'day.toml'), "mood = 4 # 保留注释`r`n")
-Invoke-JournalWindow {
+Invoke-JournalWindow -Title 'ChronoFolio · 日有页' -Scenario {
     Send-JournalText '原来的主日记'
     Send-JournalKey 0x76 # F7, saved favorite
     Send-JournalKey 0x71 # F2, independent entry

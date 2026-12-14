@@ -508,7 +508,7 @@ fn launch(cx: &mut App) {
         window_bounds: Some(WindowBounds::Windowed(bounds)),
         window_min_size: Some(size(px(860.), px(520.))),
         titlebar: Some(TitlebarOptions {
-            title: Some("ChronoFolio · 日有页".into()),
+            title: Some("ChronoFolio".into()),
             ..Default::default()
         }),
         ..Default::default()

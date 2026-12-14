@@ -76,7 +76,7 @@ function Save-JournalScreenshot([string] $Name, [IntPtr] $Handle = $hwnd, [strin
     }
     Write-Output "Screenshot: $image"
 }
-function Invoke-JournalWindow([scriptblock] $Scenario) {
+function Invoke-JournalWindow([scriptblock] $Scenario, [string] $Title = 'ChronoFolio') {
     $hwnd = $null
     $p = Start-Process -FilePath $exe -WorkingDirectory $target -WindowStyle Hidden -PassThru -RedirectStandardError (Join-Path $folder 'stderr.txt')
     try {
@@ -87,7 +87,7 @@ function Invoke-JournalWindow([scriptblock] $Scenario) {
                 Get-Content (Join-Path $folder 'stderr.txt')
                 throw "Unexpected exit: $($p.ExitCode)"
             }
-            $hwnd = Get-JournalWindows $p 'ChronoFolio · 日有页' | Select-Object -First 1
+            $hwnd = Get-JournalWindows $p $Title | Select-Object -First 1
             if ($hwnd) { break }
         }
         if (!$hwnd) {throw "Window missing in $folder"}

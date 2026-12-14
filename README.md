@@ -10,7 +10,14 @@ Windows x64 本地日志 · 0.1.0 便携版 · [MIT](LICENSE) · [开源致谢](
 
 **Chrono** 指时间，**Folio** 取书中一叶纸的意思。中文名「日有页」表达的是同一个想法，**把日子一页页收成册**。早晨写下计划，午后随手记一条灵感，晚上再回到同一天写总结。它们可以分开保存，也能按日期一起翻阅。
 
-![ChronoFolio 主窗口，日历、心情与日志编辑区](docs/desktop.png)
+![ChronoFolio 主窗口，左侧「收藏」紧邻「今日」，右侧为湖景封面和主日记](docs/desktop.png)
+
+<details>
+<summary>查看紧凑窗口下的布局</summary>
+
+![ChronoFolio 紧凑窗口，月历折叠后仍可直接访问收藏和日志本](docs/desktop-compact.png)
+
+</details>
 
 ## 开始使用
 
@@ -72,6 +79,6 @@ Release 脚本默认离线构建，静态链接 MSVC 运行库。打包还需 Ru
 
 ## 许可与致谢
 
-ChronoFolio 原创代码和文档采用 [MIT 许可](LICENSE)。湖景封面 `lake.jpg` 及截图中的该图像获准随项目展示和上传，不纳入 MIT。其他第三方内容沿用各自的许可。
+ChronoFolio 原创代码、文档与新生成的[湖景封面](crates/chronofolio-desktop/assets/lake.jpg)采用 [MIT 许可](LICENSE)。历史截图中的旧封面及第三方内容另见[素材说明](THIRD_PARTY.md)。
 
 感谢 GPUI、Ely、Lucide、SQLite、pulldown-cmark 等项目的维护者。详见[开源项目与许可](THIRD_PARTY.md)和[贡献者名单](CONTRIBUTORS.md)。

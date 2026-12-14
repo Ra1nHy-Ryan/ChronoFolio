@@ -142,7 +142,7 @@ function Write-ReleaseNotices([string] $Repository, [string] $Destination) {
     Copy-NoticeFile $lucide (Join-Path $Destination 'licenses/assets/LICENSE-Lucide')
     $lines.Add('- Lucide 图标及衍生的 Feather 图标。见 [ISC 与 MIT 许可及版权声明](licenses/assets/LICENSE-Lucide)。')
     $lines.Add('- Ely 的字体、图标与语言表。对应的上游许可文件随 `ely-core` 收录。')
-    $lines.Add('- `lake.jpg` 封面获准随项目上传，不纳入 MIT。独立使用前请另行确认授权。')
+    $lines.Add('- `lake.jpg` 为本项目使用 OpenAI 图像生成工具新生成的湖景插画，随项目采用 MIT 许可。')
     $lines.Add('')
     Copy-NoticeFile (Join-Path $Repository 'LICENSE') (Join-Path $Destination 'licenses/ChronoFolio/LICENSE')
     $lines.Add('ChronoFolio 原创代码与文档采用 [MIT 许可](licenses/ChronoFolio/LICENSE)。第三方内容沿用上游许可。')

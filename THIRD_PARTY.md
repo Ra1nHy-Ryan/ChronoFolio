@@ -35,7 +35,7 @@ Windows x64 便携包解压后，可在 `ChronoFolio/THIRD-PARTY-NOTICES.md` 查
 - 桌面界面的 SVG 来自 Lucide 1.91.0，Windows 应用图标由其中的叶片图标生成。Lucide 使用 ISC 许可，其中源自 Feather 的图标使用 MIT 许可。仓库附带两份原文及 Feather 衍生图标名单。[Lucide](https://lucide.dev/) · [Feather](https://github.com/feathericons/feather) · [图标许可及版权声明](crates/chronofolio-desktop/assets/LICENSE-Lucide)
 - Ely 自带一套 Lucide 图标，同样附 ISC 及适用的 Feather MIT 许可。Ely 内附的语言表取自 isolang 2.4，使用 Apache-2.0。两份声明随便携包的 `licenses/crates/ely-core-0.2.0/` 收录，分别位于 `icons/LICENSE` 和 `src/forms/languages-LICENSE.md`。[Ely](https://github.com/ELY-Open-Source/Ely-GPUI-Components) · [isolang](https://github.com/humenda/isolang-rs)
 - Ely 的主题使用 Inter 和 JetBrains Mono，另带供 SVG 渲染使用的 IBM Plex Sans。三套字体均使用 SIL Open Font License 1.1（`OFL-1.1`）。原文位于便携包 `licenses/crates/ely-core-0.2.0/` 下的 `assets/fonts/` 和 `assets/plex/`。[Inter](https://github.com/rsms/inter) · [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) · [IBM Plex](https://github.com/IBM/plex)
-- 湖景封面 `lake.jpg` 及含该封面的截图，按项目所有者授权随本项目上传。该授权适用于随项目上传，项目 MIT 许可的适用范围见下文。仓库未记录封面作者和原始来源。[封面文件](crates/chronofolio-desktop/assets/lake.jpg)
+- 当前[湖景封面](crates/chronofolio-desktop/assets/lake.jpg)由 OpenAI 图像生成工具按文字描述为本项目生成，随项目采用 MIT 许可。早期截图、原型和 Git 历史中的旧湖景图仅获准随项目上传，不在 MIT 授权范围内。
 
 ## HTML 原型
 
@@ -52,4 +52,4 @@ DOMPurify 的浏览器构建内含 MIT 许可的 Regenerator Runtime。版权头
 
 ## ChronoFolio 自身许可
 
-ChronoFolio 自有代码采用 MIT 许可。第三方组件沿用各自的许可，湖景封面及含该封面的截图适用上文的单独授权。[项目许可证](LICENSE)
+ChronoFolio 自有代码和新湖景封面采用 [MIT 许可](LICENSE)。第三方组件沿用各自的许可。

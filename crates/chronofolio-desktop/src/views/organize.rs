@@ -82,46 +82,32 @@ impl Journal {
     }
 
     pub(super) fn navigation(&self, cx: &Context<Self>) -> impl IntoElement {
-        let mut nav = div()
-            .id("organization")
-            .flex_1()
-            .min_h(px(132.))
-            .overflow_y_scroll()
-            .child(
-                button("template-library", "")
-                    .flex()
-                    .gap_2()
-                    .items_center()
-                    .py_2()
-                    .child(icon!("file-text", 17.))
-                    .child("模板管理")
-                    .on_click(cx.listener(|this, _, w, cx| this.manage_templates(w, cx))),
-            )
-            .child(
-                button("favorites", "")
-                    .flex()
-                    .gap_2()
-                    .items_center()
-                    .py_2()
-                    .child(icon!("star", 17.))
-                    .child("收藏")
-                    .when(self.filters.favorite, |el| el.bg(rgb(SOFT)))
-                    .on_click(
-                        cx.listener(|this, _, w, cx| this.filter_by(Criterion::Favorite, w, cx)),
-                    ),
-            )
-            .child(
-                row().mt_2().mb_1().child(small().child("日志本")).child(
-                    button("manage", "管理  ＋")
-                        .text_xs()
-                        .text_color(rgb(GREEN))
-                        .on_click(
-                            cx.listener(|this, _, w, cx| {
+        let mut nav =
+            div()
+                .id("organization")
+                .flex_1()
+                .min_h(px(96.))
+                .overflow_y_scroll()
+                .child(
+                    button("template-library", "")
+                        .flex()
+                        .gap_2()
+                        .items_center()
+                        .py_2()
+                        .child(icon!("file-text", 17.))
+                        .child("模板管理")
+                        .on_click(cx.listener(|this, _, w, cx| this.manage_templates(w, cx))),
+                )
+                .child(
+                    row().mt_2().mb_1().child(small().child("日志本")).child(
+                        button("manage", "管理  ＋")
+                            .text_xs()
+                            .text_color(rgb(GREEN))
+                            .on_click(cx.listener(|this, _, w, cx| {
                                 this.show_panel(Panel::Books(None), w, cx)
-                            }),
-                        ),
-                ),
-            );
+                            })),
+                    ),
+                );
         for (i, b) in self
             .books
             .items

@@ -120,6 +120,7 @@ impl Journal {
                             e.child(
                                 img(self.cover.clone())
                                     .w_full()
+                                    .aspect_ratio(4.0)
                                     .h(px(if compact { 92. } else { 148. }))
                                     .object_fit(ObjectFit::Cover)
                                     .rounded_lg()
@@ -234,6 +235,19 @@ impl Journal {
                         |e| e.bg(rgb(SOFT)),
                     )
                     .on_click(cx.listener(move |this, _, w, cx| this.go(today, w, cx))),
+            )
+            .child(
+                button("favorites", "")
+                    .flex()
+                    .gap_2()
+                    .items_center()
+                    .py_1()
+                    .child(icon!("star", 17.))
+                    .child("收藏")
+                    .when(self.filters.favorite, |el| el.bg(rgb(SOFT)))
+                    .on_click(
+                        cx.listener(|this, _, w, cx| this.filter_by(Criterion::Favorite, w, cx)),
+                    ),
             )
             .child(
                 button("all", "")

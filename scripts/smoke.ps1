@@ -195,7 +195,7 @@ Write-Output "PASS: $dayFolder (daily autosave, close, reopen, long text, indepe
             foreach ($handle in @($quickHwnd, $hwnd)) {
                 if (![Smoke.FolioWindow]::PostMessage($handle, 0x10, 0, 0) -or $p.WaitForExit(500) -or
                     $quickHwnd -notin @(Get-JournalWindows $p $quickTitle) -or
-                    $hwnd -notin @(Get-JournalWindows $p 'ChronoFolio · 日有页')) {
+                    $hwnd -notin @(Get-JournalWindows $p 'ChronoFolio')) {
                     throw 'WM_CLOSE closed a window while the quick draft was dirty'
                 }
             }

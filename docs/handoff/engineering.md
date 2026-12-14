@@ -89,7 +89,7 @@ $package | Format-List
 
 [资源脚本](../../crates/chronofolio-desktop/build.rs) 生成七种尺寸的叶片图标和 VERSIONINFO。[打包脚本](../../scripts/package.ps1) 检查 PE 架构、GUI 子系统、运行库导入、版本、测试特性残留和本地路径。只打包 EXE、[用户指南](../guide.md)、依赖声明及许可文件，顺序与时间戳固定。
 
-[许可收集](../../scripts/notices.ps1) 使用 Windows 目标的默认特性 Cargo 依赖图、Rust 文档、SQLite 声明及 Lucide 许可。原始 crate 缺少声明文件时，按[来源记录](../../licenses/third-party/provenance.json)核对版本和补充文件的 SHA-256。项目 MIT 正文也随包收录。湖景封面独立于 MIT 授权。
+[许可收集](../../scripts/notices.ps1) 使用 Windows 目标的默认特性 Cargo 依赖图、Rust 文档、SQLite 声明及 Lucide 许可。原始 crate 缺少声明文件时，按[来源记录](../../licenses/third-party/provenance.json)核对版本和补充文件的 SHA-256。项目 MIT 正文也随包收录。新生成的湖景封面随项目采用 MIT 许可。
 
 [解包验证](../../scripts/verify-package.ps1) 先比较 ZIP 与同名 `.sha256`，核对目录、条目、时间戳、声明链接、EXE 和指南，再按需对解压后的 EXE 执行五组默认窗口测试。它针对当前工作树的构建产物设计。检查收到的文件时，同时比对可信来源中的哈希。散列不能证明发布者身份。
 
