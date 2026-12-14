@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+# Preserve the original bytes checked against provenance.json.
+licenses/third-party/** -text

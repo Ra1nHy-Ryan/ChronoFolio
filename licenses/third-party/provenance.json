@@ -1,0 +1,223 @@
+[
+  {
+    "packages": [
+      "accesskit 0.24.1"
+    ],
+    "revision": "a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969",
+    "source": "https://github.com/AccessKit/accesskit/tree/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969",
+    "files": [
+      {
+        "path": "accesskit/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/AccessKit/accesskit/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+      },
+      {
+        "path": "accesskit/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/AccessKit/accesskit/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      {
+        "path": "accesskit/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969/LICENSE.chromium",
+        "url": "https://raw.githubusercontent.com/AccessKit/accesskit/a55d3e1a18bb9ef0e4bccc9083fb13c3e0ad8969/LICENSE.chromium",
+        "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "accesskit_consumer 0.38.0",
+      "accesskit_windows 0.34.0"
+    ],
+    "revision": "c88605b96d04431f9c3c792464a0f2f253480e94",
+    "source": "https://github.com/AccessKit/accesskit/tree/c88605b96d04431f9c3c792464a0f2f253480e94",
+    "files": [
+      {
+        "path": "accesskit/c88605b96d04431f9c3c792464a0f2f253480e94/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/AccessKit/accesskit/c88605b96d04431f9c3c792464a0f2f253480e94/LICENSE-APACHE",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+      },
+      {
+        "path": "accesskit/c88605b96d04431f9c3c792464a0f2f253480e94/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/AccessKit/accesskit/c88605b96d04431f9c3c792464a0f2f253480e94/LICENSE-MIT",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      {
+        "path": "accesskit/c88605b96d04431f9c3c792464a0f2f253480e94/LICENSE.chromium",
+        "url": "https://raw.githubusercontent.com/AccessKit/accesskit/c88605b96d04431f9c3c792464a0f2f253480e94/LICENSE.chromium",
+        "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "lyon 1.0.19",
+      "lyon_path 1.0.19"
+    ],
+    "revision": "56219c95c658d4f39de7b190d98e57d5773ba241",
+    "source": "https://github.com/nical/lyon/tree/56219c95c658d4f39de7b190d98e57d5773ba241",
+    "files": [
+      {
+        "path": "lyon/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/nical/lyon/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-APACHE",
+        "sha256": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06"
+      },
+      {
+        "path": "lyon/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/nical/lyon/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-MIT",
+        "sha256": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      },
+      {
+        "path": "apache-2.0/LICENSE-APACHE-2.0.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "note": "The Apache Software Foundation text supplements the upstream Apache notice."
+  },
+  {
+    "packages": [
+      "lyon_algorithms 1.0.22",
+      "lyon_geom 1.0.20",
+      "lyon_tessellation 1.0.23"
+    ],
+    "revision": "db98d26a1a90076a7a894262dcb51117eef643c8",
+    "source": "https://github.com/nical/lyon/tree/db98d26a1a90076a7a894262dcb51117eef643c8",
+    "files": [
+      {
+        "path": "lyon/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/nical/lyon/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-APACHE",
+        "sha256": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06"
+      },
+      {
+        "path": "lyon/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/nical/lyon/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-MIT",
+        "sha256": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      },
+      {
+        "path": "apache-2.0/LICENSE-APACHE-2.0.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "note": "The Apache Software Foundation text supplements the upstream Apache notice."
+  },
+  {
+    "packages": [
+      "profiling 1.0.18",
+      "profiling-procmacros 1.0.18"
+    ],
+    "revision": "8271551172eb6fa4cba47369aedd93790c623df9",
+    "source": "https://github.com/aclysma/profiling/tree/8271551172eb6fa4cba47369aedd93790c623df9",
+    "files": [
+      {
+        "path": "profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE",
+        "sha256": "10d30a673cd5e9349bdc02aeb48f14b3386d27d0da32df8f0a555d4aa16aa551"
+      },
+      {
+        "path": "profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT",
+        "sha256": "c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "seahash 4.1.0"
+    ],
+    "revision": "94b632aeac099031c373599313d5b5f0acbbaec0",
+    "source": "https://gitlab.redox-os.org/redox-os/seahash/-/tree/94b632aeac099031c373599313d5b5f0acbbaec0",
+    "note": "Debian's copyright record identifies the upstream authors and states the MIT terms. Its upstream source archive SHA-256 (1c107b6f4780854c8b126e228ea8869f4d7b71260f962fefb57b996b8959ba6b) matches the Cargo.lock package checksum. The file is the unmodified debian/copyright member of the linked archive.",
+    "files": [
+      {
+        "path": "seahash/94b632aeac099031c373599313d5b5f0acbbaec0/DEBIAN-COPYRIGHT",
+        "url": "https://deb.debian.org/debian/pool/main/r/rust-seahash/rust-seahash_4.1.0-1.debian.tar.xz",
+        "sha256": "268296361f3ec03e3dfb8a893c35318226119c818f5e8b7866d209e24beda60f"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "stacksafe 1.0.3",
+      "stacksafe-macro 1.0.3"
+    ],
+    "revision": "2e7d9e4191d2f707d389a87cc6773ca0fad0df84",
+    "source": "https://github.com/fast/stacksafe/tree/2e7d9e4191d2f707d389a87cc6773ca0fad0df84",
+    "files": [
+      {
+        "path": "stacksafe/2e7d9e4191d2f707d389a87cc6773ca0fad0df84/LICENSE",
+        "url": "https://raw.githubusercontent.com/fast/stacksafe/2e7d9e4191d2f707d389a87cc6773ca0fad0df84/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "svg_fmt 0.4.5"
+    ],
+    "revision": "93f414cd572b5c2781df93dbdc068ed13443d05a",
+    "source": "https://github.com/nical/rust_debug/tree/93f414cd572b5c2781df93dbdc068ed13443d05a",
+    "files": [
+      {
+        "path": "svg_fmt/93f414cd572b5c2781df93dbdc068ed13443d05a/LICENSE",
+        "url": "https://raw.githubusercontent.com/nical/rust_debug/93f414cd572b5c2781df93dbdc068ed13443d05a/LICENSE",
+        "sha256": "7e98bed7f100747aaae7d82ab94fbe6b76fd6b84b09a3aaa413bff8196d0fbb1"
+      }
+    ],
+    "note": "The pinned repository supplies the MIT text, one of the alternatives declared by the crate."
+  },
+  {
+    "packages": [
+      "taffy 0.15.1"
+    ],
+    "revision": "0064bd54cbe38bf1d8bcd6ec6ab0704d45fb048a",
+    "source": "https://github.com/DioxusLabs/taffy/tree/0064bd54cbe38bf1d8bcd6ec6ab0704d45fb048a",
+    "files": [
+      {
+        "path": "taffy/0064bd54cbe38bf1d8bcd6ec6ab0704d45fb048a/LICENSE",
+        "url": "https://raw.githubusercontent.com/DioxusLabs/taffy/0064bd54cbe38bf1d8bcd6ec6ab0704d45fb048a/LICENSE",
+        "sha256": "f97daf1a0124413dccf399a4e6626b4b74acd05282f80b6d64ac82225650b77a"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "yaml-edit 0.3.6"
+    ],
+    "revision": "780a686e5b882941b710c0ef19fd8d061d03bcc8",
+    "source": "https://github.com/jelmer/yaml-edit/blob/780a686e5b882941b710c0ef19fd8d061d03bcc8/Cargo.toml",
+    "note": "The package manifest declares Apache-2.0 at this revision. The repository has no separate license or notice file at that revision. The text here is the Apache Software Foundation's official license text; no project-specific copyright statement has been added.",
+    "files": [
+      {
+        "path": "apache-2.0/LICENSE-APACHE-2.0.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ]
+  },
+  {
+    "packages": [
+      "zune-inflate 0.2.54"
+    ],
+    "revision": "69502ce83fdfecdd0beefd677e2abb3781b29d98",
+    "source": "https://github.com/etemesi254/zune-image/tree/69502ce83fdfecdd0beefd677e2abb3781b29d98",
+    "files": [
+      {
+        "path": "zune-inflate/69502ce83fdfecdd0beefd677e2abb3781b29d98/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/etemesi254/zune-image/69502ce83fdfecdd0beefd677e2abb3781b29d98/LICENSE.md",
+        "sha256": "e870d7fd7819a9f0453c62798cb52ae95d148a8c91dc2de1d983f997143c72de"
+      },
+      {
+        "path": "zune-inflate/69502ce83fdfecdd0beefd677e2abb3781b29d98/LICENSE-ZLIB",
+        "url": "https://raw.githubusercontent.com/etemesi254/zune-image/69502ce83fdfecdd0beefd677e2abb3781b29d98/LICENSE-ZLIB",
+        "sha256": "7fa429541e55b1509909e058f2d21a37467e4958ec713b357f6e0cf9dc4ee352"
+      },
+      {
+        "path": "apache-2.0/LICENSE-APACHE-2.0.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "note": "This crate has no repository field. Its recorded commit and package subdirectory are present in the zune-image repository."
+  }
+]

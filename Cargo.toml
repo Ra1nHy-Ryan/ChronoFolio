@@ -1,0 +1,9 @@
+[workspace]
+members = ["crates/chronofolio-core", "crates/chronofolio-desktop", "crates/chronofolio-storage"]
+resolver = "3"
+
+[workspace.package]
+license = "MIT"
+
+[profile.dev]
+debug = 0

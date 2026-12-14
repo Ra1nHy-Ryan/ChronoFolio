@@ -1,0 +1,27 @@
+const {chromium}=require('playwright-core')
+const assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome',headless:true})
+ try{
+ const p=await b.newPage({viewport:{width:1440,height:940},deviceScaleFactor:.75})
+ p.setDefaultTimeout(2500)
+ const errors=[]
+ p.on('pageerror',e=>{console.log(e.message);errors.push(e)})
+ await p.goto(require('node:url').pathToFileURL(__dirname+'/ChronoFolio.html').href)
+ assert.equal(await p.title(),'ChronoFolio · 日有页')
+ assert.equal(await p.textContent('#side header b'),'ChronoFolio')
+ await p.screenshot({path:__dirname+'/preview.png'})
+ const click=a=>p.click('[data-act="'+a+'"]')
+ await click('nav:tasks');await click('jump:0:9')
+ await p.click('#body input >> nth=1')
+ await p.reload()
+ assert(await p.isChecked('#body input >> nth=1'))
+ await click('date:2026-12-15');await click('mood:5');await click('daily')
+ await p.fill('#source','## test');await click('edit')
+ assert.equal(await p.textContent('#body h2'),'test')
+ await click('quick');await p.fill('#draft','test123');await click('capture')
+ await p.fill('#query','test123');assert.equal(await p.locator('.item').count(),1)
+ assert.deepEqual(errors,[])
+ console.log('OK')
+ }finally{await b.close()}
+})()
