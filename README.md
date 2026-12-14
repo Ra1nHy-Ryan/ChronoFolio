@@ -1,10 +1,15 @@
 # ChronoFolio · 日有页
 
-Windows x64 本地日志 · 0.1.0 便携版 · [MIT](LICENSE) · [开源致谢](THIRD_PARTY.md) · [贡献者](CONTRIBUTORS.md)
+[![release v0.1.0](https://img.shields.io/badge/release-v0.1.0-243447?style=flat-square)](https://github.com/Ra1nHy-Ryan/ChronoFolio/releases/tag/v0.1.0)
+[![license MIT](https://img.shields.io/badge/license-MIT-329447?style=flat-square)](LICENSE)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square)](#开始使用)
+[![Rust Edition 2024](https://img.shields.io/badge/Rust-2024-E5A276?style=flat-square)](#从源码构建)
+[![GPUI 0.3.10](https://img.shields.io/badge/GPUI-0.3.10-635BEB?style=flat-square)](https://crates.io/crates/gpui-pre/0.3.10)
+[![Ely 0.2.0](https://img.shields.io/badge/Ely-0.2.0-7928CA?style=flat-square)](https://crates.io/crates/ely-core/0.2.0)
 
-左栏选日子，中栏选记录，右栏写 Markdown。每一天可以有一篇主日记、多篇随手记，也可以只填心情和属性。全文检索、任务和周期回顾都从这些普通文件生成。
+**ChronoFolio 是一款按日期整理的本地 Markdown 日记应用。** 每天可以写一篇主日记、几篇随手记，也可以只记录心情。日记保存在本机，离线也能搜索全文、整理任务、回顾过去。
 
-[使用说明](docs/guide.md) · [开发交接](docs/handoff/README.md) · [版本验证](docs/handoff/verification.md) · [产品决策](docs/handoff/decisions.md) · [架构](docs/architecture.md)
+[使用说明](docs/guide.md) · [主要功能](#主要功能) · [从源码构建](#从源码构建) · [开源致谢](THIRD_PARTY.md)
 
 ## 为什么叫 ChronoFolio
 
@@ -48,6 +53,8 @@ F1 打开[模板管理](docs/desktop-p42.png)，F2 新建，输入名称后按 E
 
 ## 文件结构
 
+[开发交接](docs/handoff/README.md) · [版本验证](docs/handoff/verification.md) · [产品决策](docs/handoff/decisions.md) · [架构](docs/architecture.md)
+
 | 路径 | 职责 |
 | --- | --- |
 | [crates/chronofolio-core](crates/chronofolio-core/) | 日期、日志模型、Markdown 解析和任务识别 |
@@ -81,4 +88,4 @@ Release 脚本默认离线构建，静态链接 MSVC 运行库。打包还需 Ru
 
 ChronoFolio 原创代码、文档与新生成的[湖景封面](crates/chronofolio-desktop/assets/lake.jpg)采用 [MIT 许可](LICENSE)。历史截图中的旧封面及第三方内容另见[素材说明](THIRD_PARTY.md)。
 
-感谢 GPUI、Ely、Lucide、SQLite、pulldown-cmark 等项目的维护者。详见[开源项目与许可](THIRD_PARTY.md)和[贡献者名单](CONTRIBUTORS.md)。
+感谢 GPUI、Ely、Lucide、SQLite、pulldown-cmark 等项目的维护者。详见[开源项目与许可](THIRD_PARTY.md)。
