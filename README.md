@@ -26,7 +26,7 @@
 
 ## 开始使用
 
-解压 Windows x64 便携包到可写目录，运行 `ChronoFolio.exe`。本地开发工作区的便携副本在 `portable/ChronoFolio.exe`。日志和设置都保存在 EXE 旁的 `data/`。升级前请先退出并备份整个目录，再替换 EXE。一个目录同时只允许一个写入会话。
+解压 Windows x64 便携包到可写目录，运行 `ChronoFolio.exe`。日志和设置都保存在 EXE 旁的 `data/`。升级前请先退出并备份整个目录，再替换 EXE。一个目录同时只允许一个写入会话。
 
 ## 主要功能
 
@@ -53,7 +53,7 @@ F1 打开[模板管理](docs/desktop-p42.png)，F2 新建，输入名称后按 E
 
 ## 文件结构
 
-[开发交接](docs/handoff/README.md) · [版本验证](docs/handoff/verification.md) · [产品决策](docs/handoff/decisions.md) · [架构](docs/architecture.md)
+[设计思想与产品规约](docs/design.md) · [工程架构](docs/architecture.md) · [开发与验证流程](AGENTS.md)
 
 | 路径 | 职责 |
 | --- | --- |
@@ -61,7 +61,7 @@ F1 打开[模板管理](docs/desktop-p42.png)，F2 新建，输入名称后按 E
 | [crates/chronofolio-storage](crates/chronofolio-storage/) | 文件读写、SQLite 索引、备份与恢复 |
 | [crates/chronofolio-desktop](crates/chronofolio-desktop/) | GPUI 与 Ely 桌面界面、Windows 快捷键、图标与构建资源 |
 | [scripts](scripts/) | Windows 窗口回归、Release 构建、许可收集和打包校验 |
-| [docs](docs/) | 使用指南、架构、界面截图与验收记录 |
+| [docs](docs/) | 产品设计、工程架构、使用指南与界面截图 |
 | [prototype](prototype/) | 独立的 HTML 交互原型 |
 | [licenses](licenses/) | 上游许可补充文件及其来源、版本和校验值 |
 
@@ -76,13 +76,13 @@ cargo fetch --locked --target x86_64-pc-windows-msvc
 cargo test --workspace --locked --offline
 # 开发时可运行 cargo run --locked --offline -p chronofolio-desktop
 ./scripts/build-release.ps1
-./scripts/package.ps1
-./scripts/verify-package.ps1 -Archive target/dist/ChronoFolio-0.1.0-windows-x64.zip
+$package = ./scripts/package.ps1
+./scripts/verify-package.ps1 -Archive $package.Archive
 ```
 
-正式包生成于 `target/dist/`，包含 EXE、使用说明和许可清单，另附 ZIP 的 SHA-256 文件。本次交付的程序包和独立源码包也保存在 `portable/packages/`。打包不会读取便携工作区的个人数据，也不会覆盖已有同名包。原型在 [prototype](prototype/ChronoFolio.html)，Rust 构建无需 Node.js。
+正式包生成于 `target/dist/`，包含 EXE、使用说明和许可清单，另附 ZIP 的 SHA-256 文件。打包不会读取便携工作区的个人数据，也不会覆盖已有同名包。原型在 [prototype](prototype/ChronoFolio.html)，Rust 构建无需 Node.js。
 
-Release 脚本默认离线构建，静态链接 MSVC 运行库。打包还需 Rust 标准库版权文档，可用 `rustup component add rust-docs` 补齐。详细步骤见[工程手册](docs/handoff/engineering.md)。
+Release 脚本默认离线构建，静态链接 MSVC 运行库。打包还需 Rust 标准库版权文档，可用 `rustup component add rust-docs` 补齐。详细步骤见[开发规约](AGENTS.md#交付与仓库维护)。
 
 ## 许可与致谢
 

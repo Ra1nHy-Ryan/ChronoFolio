@@ -1,6 +1,6 @@
 # ChronoFolio · Windows 工程架构
 
-2026-12-14 · 0.1.0 · [项目交接](handoff/README.md) · [工程手册](handoff/engineering.md) · [产品与存储设计](design.md)
+Windows x64 · [设计思想与产品规约](design.md) · [开发与验证流程](../AGENTS.md) · [使用指南](guide.md)
 
 ## 1. 运行边界
 
@@ -35,7 +35,7 @@ F1 管理的模板与正文使用不同编辑器。模板文件保存在 `templa
 ## 3. Markdown、长文与检索
 
 - **编辑与阅读**　[syntax.rs](../crates/chronofolio-desktop/src/syntax.rs) 利用 Markdown 位置做源码样式，保留标记，长文优先处理光标附近。阅读和分栏通过 [reader.rs](../crates/chronofolio-desktop/src/reader.rs) 缓存排版输入。附件先复制到该日 `assets/`，通过校验后才插入相对链接。远程资源不会自动下载。
-- **光标**　Ely 负责选区、组合输入及 UTF-16 转换。主窗口、快窗和模板共用 [EditorScroll](../crates/chronofolio-desktop/src/editor_scroll.rs)。外层 GPUI 滚动区域负责整个文档，按视口与光标变化调整偏移，允许用户独立滚动。翻页通过布局位置计算目标偏移。Windows 输入法候选及组合坐标在界面线程读取核对。
+- **光标**　Ely 负责选区、组合输入及 UTF-16 转换。主窗口、快窗和模板共用 [EditorScroll](../crates/chronofolio-desktop/src/editor_scroll.rs)。外层 GPUI 滚动区域负责整个文档，按视口与光标变化调整偏移，允许用户独立滚动。[长文翻页](desktop-long.png)通过布局位置计算目标偏移。Windows 输入法候选及组合坐标在界面线程读取核对。
 - **任务**　[core/tasks.rs](../crates/chronofolio-core/src/tasks.rs) 从 Markdown 解析事件得到行号、标记范围和正文哈希。代码块内示例不会成为待办。勾选前核对版本并只改标记。跳转成功后才切页并选中原文，文件不可读时保留原页面。
 - **查询**　[core/search.rs](../crates/chronofolio-core/src/search.rs) 统一处理 Unicode 大小写折叠，并将命中映射回原始 UTF-8 字节区间。SQLite 对折叠后的正文做字面子串匹配，支持中文单字和短语。桌面端再合并日期、标题、摘要、日志本和标签匹配，并应用组合筛选。一次显示 60 条，可以继续加载。查询约 140 毫秒后执行，新输入取消过时结果。提前按回车会等待当前查询，再定位到首项并切换原生文本焦点。
 
@@ -58,6 +58,14 @@ F1 管理的模板与正文使用不同编辑器。模板文件保存在 `templa
 
 以上文件均未加密。快照不能保证保留断电前最后几次按键，备份也无法对其他程序并发修改的整个目录提供同一时刻的文件系统快照。备份和回收站都没有自动删除策略。
 
-## 6. 继续维护
+## 6. 按问题查找代码
 
-原型与早期方案见[产品设计](design.md)和[关键决策](handoff/decisions.md)。早期设想中的统一后台写队列、长期文件监听、外部移动的 ID 追踪及重复记录合并未进入本版。实际构建、验证命令与硬件限制分别见[工程手册](handoff/engineering.md)和[验收记录](handoff/verification.md)。
+| 现象 | 从哪里开始 |
+| --- | --- |
+| 切换日期后草稿、选区或分类丢失 | [主窗口](../crates/chronofolio-desktop/src/main.rs) · [草稿](../crates/chronofolio-desktop/src/drafts.rs) · [分类](../crates/chronofolio-desktop/src/organization.rs) |
+| 快窗重复打开、热键失效或配置未应用 | [快窗](../crates/chronofolio-desktop/src/quick.rs) · [热键](../crates/chronofolio-desktop/src/hotkey.rs) · [设置](../crates/chronofolio-desktop/src/hub.rs) |
+| 模板与字段值不一致 | [模板编辑](../crates/chronofolio-desktop/src/templates.rs) · [属性表单](../crates/chronofolio-desktop/src/fields.rs) · [属性存储](../crates/chronofolio-storage/src/properties.rs) · [元数据](../crates/chronofolio-storage/src/metadata.rs) |
+| 附件导入失败或链接失效 | [导入流程](../crates/chronofolio-desktop/src/attachments.rs) · [文件校验](../crates/chronofolio-storage/src/attachments.rs) |
+| 检索、任务或统计与原文不同步 | [浏览](../crates/chronofolio-desktop/src/browsing.rs) · [任务](../crates/chronofolio-desktop/src/tasks.rs) · [回顾](../crates/chronofolio-desktop/src/review.rs) · [数据管理](../crates/chronofolio-desktop/src/workspace.rs) |
+
+记录未出现在列表时，先检查日期目录、文件名、编码和文件头。旧版 `data/draft.md` 没有归档日期，单独编辑并随工作区备份，不参与搜索和回顾。确认源文件可读后，再排查扫描队列和索引。
