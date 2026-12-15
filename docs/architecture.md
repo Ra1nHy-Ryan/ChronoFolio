@@ -1,6 +1,6 @@
 # ChronoFolio · Windows 工程架构
 
-Windows x64 · [设计思想与产品规约](design.md) · [开发与验证流程](../AGENTS.md) · [使用指南](guide.md)
+[文档索引](README.md) · [设计思想与产品规约](design.md) · [开发与验证流程](../AGENTS.md) · [使用指南](guide.md) · [文件格式](file-format.md)
 
 ## 1. 运行边界
 

@@ -1,6 +1,6 @@
 # ChronoFolio 开发规约
 
-适用于本仓库。先读[设计思想与产品规约](docs/design.md)，按需查[工程架构](docs/architecture.md)和[使用指南](docs/guide.md)。设计文档说明应当保持的行为，架构文档解释代码如何实现，本文指导修改和验收。
+适用于本仓库。先读[设计思想与产品规约](docs/design.md)，按需查[文件格式](docs/file-format.md)、[工程架构](docs/architecture.md)和[使用指南](docs/guide.md)。[文档索引](docs/README.md)列出各主题的维护位置与回归入口。使用 doc-dev 时按[任务记录说明](docs/tasks/README.md)保存进度。
 
 ## 开始前
 

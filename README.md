@@ -9,7 +9,7 @@
 
 **ChronoFolio 是一款按日期整理的本地 Markdown 日记应用。** 每天可以写一篇主日记、几篇随手记，也可以只记录心情。日记保存在本机，离线也能搜索全文、整理任务、回顾过去。
 
-[使用说明](docs/guide.md) · [主要功能](#主要功能) · [从源码构建](#从源码构建) · [开源致谢](THIRD_PARTY.md)
+[使用说明](docs/guide.md) · [主要功能](#主要功能) · [从源码构建](#从源码构建) · [开源致谢](THIRD_PARTY.md) · [文档索引](docs/README.md)
 
 ## 为什么叫 ChronoFolio
 
@@ -61,7 +61,7 @@ F1 打开[模板管理](docs/desktop-p42.png)，F2 新建，输入名称后按 E
 | [crates/chronofolio-storage](crates/chronofolio-storage/) | 文件读写、SQLite 索引、备份与恢复 |
 | [crates/chronofolio-desktop](crates/chronofolio-desktop/) | GPUI 与 Ely 桌面界面、Windows 快捷键、图标与构建资源 |
 | [scripts](scripts/) | Windows 窗口回归、Release 构建、许可收集和打包校验 |
-| [docs](docs/) | 产品设计、工程架构、使用指南与界面截图 |
+| [docs](docs/README.md) | 使用指南、产品规约、文件格式、工程架构、界面截图与任务记录 |
 | [prototype](prototype/) | 独立的 HTML 交互原型 |
 | [licenses](licenses/) | 上游许可补充文件及其来源、版本和校验值 |
 
